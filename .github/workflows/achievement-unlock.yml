@@ -85,7 +85,7 @@ jobs:
           if any(f.startswith("docs/") or "README" in f.upper() for f in filenames):
             badges.append(("📚", "Documentarian"))
 
-          # 🧪 Test Driven — changed any test file
+          # 🧪 Test Driven — changed any test fil
           if any(f.startswith("tests/") or "test_" in f.lower() for f in filenames):
             badges.append(("🧪", "Test Driven"))
 
